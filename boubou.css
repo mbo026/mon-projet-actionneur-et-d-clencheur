@@ -1,0 +1,38 @@
+.box{
+    height: 50px;
+    width: 50px;
+    background-color: aqua;
+    
+}
+.box:hover{
+
+    transform:translate(200px,400px) ;
+    background-color: aqua;
+    
+}
+.box2{
+    
+  width: 150px;
+  height: 150px;
+  background-color: blue;
+  border-radius: 50%;
+ 
+
+}
+.box2:hover{
+ transform:translate(-100px,-150px);
+ background-color: aqua;
+
+}
+.box3{
+    
+    height: 50px;
+    width: 100px;
+    background-color: aqua ;
+    
+}
+.box3:hover{
+    transform:translate(300px,-50px) ;
+    background-color: black;
+
+}
